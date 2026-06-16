@@ -43,4 +43,4 @@ artifacts live in the ASHE repository under `infrastructure/protocols/ashe/`.
 
 ## License
 
-TBD (recommended: Apache-2.0, matching the open-protocol ecosystem ASHE composes with).
+Apache License 2.0 — see [LICENSE](LICENSE). Copyright 2026 Patrick Karle.
