@@ -1,0 +1,6 @@
+{
+  "name": "ASHE Protocol",
+  "description": "The formal authorization and accountability layer beneath the agent economy.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
